@@ -5,3 +5,21 @@ Welcome to the TaroDvaTemplate wiki!
 3. 子组件会生成#shadow-root影子宿主，使用百分比宽高不生效，改用 `vw vh`，或者使用
 `:root {width: ; height: ; }`  
 4. `@connect(({modelName}) => ({...modelName}))`中，`modelName`要和`model`文件中导出的名字相同  
+5. Swiper组件嵌套ScrollView组件设置mutil-column瀑布流，无效；改用View组件自定义swiper并且不设置height属性,其他swiper-item可设置height属性，但是瀑布流item不能设置样式高度，原因暂不明确！
+   ```javascript
+      <View
+        className='swiper'
+        // style={`height: ${h}px;`} //
+        onTouchStart={this.touchStart}
+        onTouchMove={this.touchMove}
+        onTouchEnd={this.touchEnd}
+        onTouchCancel={this.touchCancel}
+        onTouchForceChange={this.touchChange}
+      >
+        {pageIndex === 0 && <FlowlistCmp 
+          items={notes}
+          clickHandle={this.gotoDetail}
+        />
+        }
+      </View>
+```
