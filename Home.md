@@ -23,3 +23,4 @@ Welcome to the TaroDvaTemplate wiki!
         }
       </View>
 ```
+6. 组件嵌套使用ScrollView渲染内部card组件，当model文件默认列表不为空时，首次渲染不会重新渲染有默认值的前几个选项  
