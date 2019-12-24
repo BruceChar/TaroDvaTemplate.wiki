@@ -24,4 +24,5 @@ Welcome to the TaroDvaTemplate wiki!
       </View>
 ```
 6. 组件嵌套使用ScrollView渲染内部card组件，当model文件默认列表不为空时，首次渲染不会重新渲染有默认值的前几个选项  
-7. 在taro中，`style`行内样式 `px`单位为实际屏幕尺寸，`rpx`单位为小程序`750rpx`宽度；
+7. 在taro中，`style`行内样式 `px`单位为实际屏幕尺寸，`rpx`单位为小程序`750rpx`宽度
+8. 通过dispatch更新列表内部值域，不会使组件重新渲染，但是列表item数目变化会重新渲染  
