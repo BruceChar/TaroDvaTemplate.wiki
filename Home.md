@@ -26,3 +26,7 @@ Welcome to the TaroDvaTemplate wiki!
 6. 组件嵌套使用ScrollView渲染内部card组件，当model文件默认列表不为空时，首次渲染不会重新渲染有默认值的前几个选项  
 7. 在taro中，`style`行内样式 `px`单位为实际屏幕尺寸，`rpx`单位为小程序`750rpx`宽度
 8. 通过dispatch更新列表内部值域，不会使组件重新渲染，但是列表item数目变化会重新渲染  
+9. redux @connect注解连接多个state域，若域中有同名字段，会导致字段更新冲突
+10. taro中,map列表中的组件使用事件绑定有时存在列表项字段`not define`错误，使用 
+`event={() => {this.realEvent(item.field)} }`
+可解决
